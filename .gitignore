@@ -1,0 +1,14 @@
+tools/*
+!tools/fetch_firebase.py
+!tools/google_services_to_res.py
+build/
+*.keystore
+*password*
+*.pem
+public-key.b64
+__pycache__/
+google-services.json
+*.apk
+*.idsig
+android/libs/*.jar
+gemini-*.md

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Retrieve window content and interactive windows. Include views apps
+     mark not-important and report view IDs: Compose/WebView hierarchies
+     (Tesco) can otherwise collapse to an empty tree. Screenshot enabled
+     Phase 2 for canvas apps with no usable tree (Tesco raw_nodes=5);
+     screenshots are per signed command, whitelisted foreground only,
+     never stored on phone. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/accessibility_description"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:notificationTimeout="100"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canTakeScreenshot="true"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagIncludeNotImportantViews|flagReportViewIds" />

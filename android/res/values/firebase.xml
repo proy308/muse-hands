@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Firebase config values for the FCM wake channel.
+  These PLACEHOLDER values are replaced at build time: when
+  google-services.json (Prashant's, from his Firebase project) is
+  present at the repo root, build.sh regenerates this file's real
+  equivalents into the build tree and compiles those instead.
+  With placeholders, PushPolicy reports not_configured and Firebase
+  is never initialised. Never paste real values into this file in
+  the repo; google-services.json is gitignored.
+-->
+<resources>
+    <string name="google_app_id">PLACEHOLDER_APP_ID</string>
+    <string name="gcm_defaultSenderId">PLACEHOLDER_SENDER_ID</string>
+    <string name="google_api_key">PLACEHOLDER_API_KEY</string>
+    <string name="google_project_id">PLACEHOLDER_PROJECT_ID</string>
+</resources>

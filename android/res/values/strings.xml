@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Muse Hands. During a connection you start, Muse can read, screenshot and act in apps you whitelist: tap, type, scroll and swipe. Consequential actions need your approval in chat. Banking, WhatsApp, authenticators and password managers are hard-blocked.</string>
+</resources>
